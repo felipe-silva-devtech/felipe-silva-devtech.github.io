@@ -3,36 +3,41 @@ import "./App.scss";
 export function App() {
   return (
     <div className="site-shell">
+      <a className="skip-link" href="#main-content">
+        Pular para o conteúdo
+      </a>
       <header className="site-header">
         <div className="site-container site-header__inner">
-          <a className="brand" href="#inicio" aria-label="Ir para o inicio">
+          <a className="brand" href="#inicio" aria-label="Ir para o início">
             <span className="brand__mark">F</span>
             <span>Felipe Silva</span>
           </a>
-          <nav className="main-nav" aria-label="Navegacao principal">
+          <nav className="main-nav" aria-label="Navegação principal">
             <a href="#sobre">Sobre</a>
-            <a href="#competencias">Competencias</a>
-            <a href="#experiencia">Experiencia</a>
+            <a href="#competencias">Competências</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#formacao">Formação</a>
           </nav>
           <a
             className="header-cta"
             href="/cv-felipe-alves-da-silva_ds.pdf"
             download
+            aria-label="Baixar currículo em PDF"
           >
             Baixar CV
           </a>
         </div>
       </header>
 
-      <main>
+      <main id="main-content">
         <section className="hero" id="inicio" aria-labelledby="hero-title">
           <div className="site-container hero__grid">
             <div className="hero__content">
               <p className="eyebrow">
-                <span /> Disponivel para novos projetos
+                <span /> Disponível para novos projetos
               </p>
               <h1 id="hero-title">
-                Frontend que transforma
+                Front-end que transforma
                 <span>complexidade em escala.</span>
               </h1>
               <p className="hero__summary">
@@ -42,10 +47,10 @@ export function App() {
               </p>
               <div className="hero__actions">
                 <a className="button button--primary" href="#experiencia">
-                  Ver experiencia <span aria-hidden="true">↓</span>
+                  Ver experiência <span aria-hidden="true">↓</span>
                 </a>
                 <a
-                  className="button button--ghost"
+                  className="button button--contact"
                   href="mailto:felipe.silva.devtech@gmail.com"
                 >
                   Vamos conversar
@@ -53,7 +58,7 @@ export function App() {
               </div>
             </div>
 
-            <div className="hero__visual" aria-label="Retrato de Felipe Silva">
+            <div className="hero__visual">
               <div className="hero__orb hero__orb--one" />
               <div className="hero__orb hero__orb--two" />
               <img src="/images/profile-home.png" alt="Felipe Silva" />
@@ -62,7 +67,7 @@ export function App() {
                 <span>
                   anos de
                   <br />
-                  experiencia
+                  experiência
                 </span>
               </div>
             </div>
@@ -74,37 +79,38 @@ export function App() {
             <div>
               <p className="section-kicker">01 / Sobre</p>
               <h2 id="about-title">
-                Produtos solidos.
+                Produtos sólidos.
                 <br />
-                Times mais rapidos.
+                Times mais rápidos.
               </h2>
             </div>
             <div className="about__copy">
               <p>
-                Sou Desenvolvedor Front-end Senior com mais de 7 anos de
-                experiencia construindo interfaces, bibliotecas e plataformas
-                escalaveis. Gosto de unir arquitetura cuidadosa, experiencia
-                visual consistente e colaboracao direta com produto e negocio.
+                Sou desenvolvedor Front-end Sênior com mais de 7 anos de
+                experiência construindo interfaces, bibliotecas e plataformas
+                escaláveis. Gosto de unir arquitetura cuidadosa, experiência
+                visual consistente e colaboração direta com produto e negócio.
               </p>
               <p>
-                Minha trajetoria passou por Meiuca, Raio, Dasa e Agile Content,
+                Minha trajetória passou por Meiuca, Raio, Dasa e Agile Content,
                 criando Design Systems adotados por dezenas de equipes,
                 modernizando plataformas de streaming e conduzindo entregas
                 junto a clientes e POs.
               </p>
-              <div
-                className="about__stats"
-                aria-label="Indicadores profissionais"
-              >
-                <div>
-                  <strong>70+</strong>
-                  <span>equipes usando o DS da Dasa</span>
-                </div>
-                <div>
-                  <strong>2023</strong>
-                  <span>Contratacao do Ano — Meiuca</span>
-                </div>
-              </div>
+              <ul className="about__stats" aria-label="Resultados e liderança">
+                <li>
+                  <strong>40%</strong>
+                  <span>mais rapidez na entrega de projetos na Meiuca</span>
+                </li>
+                <li>
+                  <strong>+ de 70</strong>
+                  <span>times adotaram o Design System na Dasa</span>
+                </li>
+                <li>
+                  <strong>+ de 2</strong>
+                  <span>desenvolvedores em equipes lideradas</span>
+                </li>
+              </ul>
             </div>
           </div>
         </section>
@@ -117,10 +123,10 @@ export function App() {
           <div className="site-container">
             <div className="section-heading">
               <div>
-                <p className="section-kicker">02 / Competencias</p>
+                <p className="section-kicker">02 / Competências</p>
                 <h2 id="skills-title">O que eu construo</h2>
               </div>
-              <p>Da arquitetura a interface final.</p>
+              <p>Da arquitetura à interface final.</p>
             </div>
 
             <div className="skills__grid">
@@ -128,7 +134,7 @@ export function App() {
                 <span className="skill-card__number">01</span>
                 <h3>Design Systems</h3>
                 <p>
-                  Bibliotecas React e Web Components, tokens, documentacao e
+                  Bibliotecas React e Web Components, tokens, documentação e
                   testes visuais.
                 </p>
                 <ul>
@@ -139,10 +145,10 @@ export function App() {
               </article>
               <article className="skill-card skill-card--accent">
                 <span className="skill-card__number">02</span>
-                <h3>Arquitetura Frontend</h3>
+                <h3>Arquitetura Front-end</h3>
                 <p>
-                  Componentes reutilizaveis, Microfrontends e plataformas
-                  integradas a CMS.
+                  Componentes reutilizáveis, microfrontends e plataformas
+                  integradas a um CMS.
                 </p>
                 <ul>
                   <li>TypeScript</li>
@@ -152,10 +158,10 @@ export function App() {
               </article>
               <article className="skill-card">
                 <span className="skill-card__number">03</span>
-                <h3>Entrega & Qualidade</h3>
+                <h3>Entrega e qualidade</h3>
                 <p>
-                  Pipelines confiaveis, automacao e uma cultura orientada a
-                  melhoria continua.
+                  Pipelines confiáveis, automação e uma cultura orientada à
+                  melhoria contínua.
                 </p>
                 <ul>
                   <li>CI/CD</li>
@@ -175,8 +181,8 @@ export function App() {
           <div className="site-container">
             <div className="section-heading">
               <div>
-                <p className="section-kicker">03 / Trajetoria</p>
-                <h2 id="experience-title">Experiencia profissional</h2>
+                <p className="section-kicker">03 / Trajetória</p>
+                <h2 id="experience-title">Experiência profissional</h2>
               </div>
             </div>
 
@@ -184,14 +190,14 @@ export function App() {
               <article className="timeline__item">
                 <div className="timeline__meta">
                   <time>2025 — 2026</time>
-                  <span>Sao Paulo, SP</span>
+                  <span>São Paulo, SP</span>
                 </div>
                 <div className="timeline__role">
                   <h3>Senior Frontend Developer</h3>
                   <p className="timeline__company">Raio</p>
                   <p>
                     Criei e implementei Design Systems para clientes e
-                    plataformas com Microfrontends integradas a CMS. Conduzi
+                    plataformas com microfrontends integradas a um CMS. Conduzi
                     alinhamentos de produto, arquitetura e prazos.
                   </p>
                 </div>
@@ -200,7 +206,7 @@ export function App() {
               <article className="timeline__item">
                 <div className="timeline__meta">
                   <time>2023 — 2025</time>
-                  <span>Sao Paulo, SP</span>
+                  <span>São Paulo, SP</span>
                 </div>
                 <div className="timeline__role">
                   <h3>Senior Frontend Developer</h3>
@@ -208,10 +214,10 @@ export function App() {
                   <p>
                     Criei Design Systems para diversos clientes e ajudei a
                     introduzir novos conceitos arquiteturais em React, Web
-                    Components e frameworks diferentes.
+                    Components e diferentes frameworks.
                   </p>
                   <span className="timeline__award">
-                    Contratacao do Ano 2023
+                    Contratação do Ano em 2023
                   </span>
                 </div>
               </article>
@@ -219,13 +225,13 @@ export function App() {
               <article className="timeline__item">
                 <div className="timeline__meta">
                   <time>2021 — 2023</time>
-                  <span>Sao Paulo, SP</span>
+                  <span>São Paulo, SP</span>
                 </div>
                 <div className="timeline__role">
                   <h3>Frontend Developer</h3>
                   <p className="timeline__company">Dasa</p>
                   <p>
-                    Liderança da biblioteca de Design System em React e Web
+                    Liderei a biblioteca de Design System em React e Web
                     Components, usada por mais de 70 equipes. Configurei CI/CD
                     com Jenkins e Docker.
                   </p>
@@ -235,15 +241,15 @@ export function App() {
               <article className="timeline__item">
                 <div className="timeline__meta">
                   <time>2018 — 2021</time>
-                  <span>Sao Paulo, SP</span>
+                  <span>São Paulo, SP</span>
                 </div>
                 <div className="timeline__role">
                   <h3>Frontend Developer</h3>
                   <p className="timeline__company">Agile Content</p>
                   <p>
-                    Atuei no Now Online, hoje Claro TV+, desenvolvendo portal
-                    React, CMS AngularJS e aplicacao Chromecast, além de apoiar
-                    um BFF em Express.
+                    Atuei no Now Online, hoje Claro TV+, desenvolvendo portal um
+                    portal em React, um CMS em AngularJS e uma aplicação para
+                    Chromecast, além de apoiar um BFF em Express.
                   </p>
                 </div>
               </article>
@@ -251,22 +257,31 @@ export function App() {
           </div>
         </section>
 
-        <section className="education" aria-label="Formacao e idiomas">
-          <div className="site-container education__grid">
-            <article>
-              <p className="section-kicker">Formacao</p>
-              <h3>Analise e Desenvolvimento de Sistemas</h3>
-              <p>Unicesumar · 2018 — 2020</p>
-              <h3>Tecnico em Informatica</h3>
-              <p>ETEC · 2017 — 2018</p>
-            </article>
-            <article>
-              <p className="section-kicker">Idiomas</p>
-              <h3>Portugues</h3>
-              <p>Nativo</p>
-              <h3>Ingles</h3>
-              <p>Limitado para trabalho</p>
-            </article>
+        <section
+          className="education"
+          id="formacao"
+          aria-labelledby="education-title"
+        >
+          <div className="site-container">
+            <h2 className="section-kicker" id="education-title">
+              Formação e idiomas
+            </h2>
+            <div className="education__grid">
+              <article>
+                <p className="section-kicker">Formação</p>
+                <h3>Análise e Desenvolvimento de Sistemas</h3>
+                <p>Unicesumar · 2018 — 2020</p>
+                <h3>Técnico em Informática</h3>
+                <p>ETEC · 2017 — 2018</p>
+              </article>
+              <article>
+                <p className="section-kicker">Idiomas</p>
+                <h3>Português</h3>
+                <p>Nativo</p>
+                <h3>Inglês</h3>
+                <p>Nível limitado para o trabalho</p>
+              </article>
+            </div>
           </div>
         </section>
       </main>
@@ -282,7 +297,7 @@ export function App() {
               felipe.silva.devtech@gmail.com
             </a>
           </div>
-          <div className="social-links" aria-label="Redes sociais">
+          <nav className="social-links" aria-label="Redes sociais">
             <a
               href="https://www.linkedin.com/in/felipesilvadevtech/"
               target="_blank"
@@ -297,7 +312,7 @@ export function App() {
             >
               GitHub ↗
             </a>
-          </div>
+          </nav>
         </div>
       </footer>
     </div>
