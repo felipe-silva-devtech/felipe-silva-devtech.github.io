@@ -247,8 +247,8 @@ export function App() {
                   <h3>Frontend Developer</h3>
                   <p className="timeline__company">Agile Content</p>
                   <p>
-                    Atuei no Now Online, hoje Claro TV+, desenvolvendo portal um
-                    portal em React, um CMS em AngularJS e uma aplicação para
+                    Atuei no Now Online, hoje Claro TV+, desenvolvendo um portal
+                    em React, um CMS em AngularJS e uma aplicação para
                     Chromecast, além de apoiar um BFF em Express.
                   </p>
                 </div>
